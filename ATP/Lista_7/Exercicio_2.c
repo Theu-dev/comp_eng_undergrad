@@ -1,14 +1,13 @@
 #include <stdio.h>
-#include <stdlib.h>
 
 int main()
 {
-    float num[10], media = 0;
+    float num[200], media = 0;
     int i;
 
     printf("\n");
 
-    for(i = 0; i < 10; i++)
+    for(i = 0; i < 200; i++)
     {
         printf("Digite o %d numero: ", i + 1);
         scanf("%f", &num[i]);
@@ -21,7 +20,7 @@ int main()
     printf("\n");
     printf("Media: %.2f\n", media);
 
-    for(i = 0; i < 10; i++)
+    for(i = 0; i < 200; i++)
     {
 
         if(num[i] > media)
