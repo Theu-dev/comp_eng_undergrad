@@ -39,9 +39,7 @@ int main()
     {
 
         for(j = 0; j < COL; j++)
-        {
-            printf("%d ", C[i][j]);
-        }
+        {printf("%d ", C[i][j]);}
         
         printf("\n");
     }
